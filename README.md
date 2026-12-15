@@ -81,4 +81,4 @@ The bundle ID is currently `pro.starport.story`. Set your Apple signing team and
 - `StarportTests/` — story-graph reachability and progress tests
 - `.github/workflows/ios.yml` — test and simulator-build gates
 
-This is an early playable foundation. Experience, writing quality, purchasing and privacy must be reviewed on real iPhone hardware before release.
+This is an early playable foundation. Before release, review the experience, writing, privacy and purchase behavior. Use automated tests or a supported iOS simulator for flows they can exercise, and actual StoreKit sandbox or account evidence for provider-dependent behavior. A physical iPhone is not a separate release sign-off.

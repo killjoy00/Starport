@@ -2,7 +2,7 @@
 
 StarPort is an iOS adventure-reading app for people aged 13 and older.
 
-**Email:** killjoy00@yahoo.com (subject: StarPort support). This is the public contact also used by the developer's EZ Trivia app.
+**Email:** gamingforwardllc@gmail.com (subject: StarPort support). This is the public contact also used by the developer's EZ Trivia app.
 
 For feedback or bugs, you may also [open a GitHub issue](https://github.com/killjoy00/Starport/issues/new). Please do not include personal information or purchase details in public issues.
 

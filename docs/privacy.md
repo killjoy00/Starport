@@ -1,6 +1,6 @@
 # StarPort privacy policy
 
-Last updated: November 10, 2026.
+Last updated: December 27, 2026.
 
 StarPort is intended **only for users aged 13 and older**. We don't ask for an account, name, date of birth, or email address.
 
@@ -28,6 +28,6 @@ StarPort currently has no chat, social profiles, user-generated content, or deve
 
 ## Contact
 
-For privacy questions, email **killjoy00@yahoo.com**, subject **StarPort Privacy**.
+For privacy questions, email **gamingforwardllc@gmail.com**, subject **StarPort Privacy**.
 
 We will review this policy whenever the app's SDKs or privacy practices change.
